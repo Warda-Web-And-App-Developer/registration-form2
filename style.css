@@ -1,0 +1,175 @@
+body{
+   
+    color: rgb(1, 112, 70); ;
+}
+
+#sign{
+    font-size: 35px;
+    font-weight: bold;
+    padding-right: 300px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#box{
+   color:  rgb(1, 112, 70);
+    background-color: rgb(80, 252, 186);
+    width: 800px;
+    height: 45px;
+}
+#main{
+    background-color: rgb(191, 253, 235);
+    height: 620px;
+    width: 850px;
+    padding-top: 20px;
+}
+.div{
+    
+   border: 3px rgb(80, 252, 186) solid;
+    width: 730px;
+    height: 520px;
+    padding-left: 20px;
+}
+.b{
+    padding-left:100px ;
+    position: relative;
+right: 190px;
+}
+.d{
+position: relative;
+left: 200px;
+bottom: 20px;
+padding-left:100px ;
+}
+.a{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    color: rgb(1, 112, 70);
+    position: relative;
+right: 325px;
+}
+.c{
+    position: relative;
+    bottom: 20px;
+    left: -31px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    color: rgb(1, 112, 70);
+}
+.f{
+    padding-left: 400px;
+    position: relative;
+    right: 84px;
+}
+.e{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    color: rgb(1, 112, 70);
+    position: relative;
+    right: 320px;
+}
+.g{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    color: rgb(1, 112, 70);
+    position: relative;
+    right: 343px;
+}
+.h{
+    padding-left: 101px;
+    position: relative;
+    right: 185px;
+}
+.i{
+    position: relative;
+    bottom: 20px;
+    right: 25px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    color: rgb(1, 112, 70);
+}
+.j{
+    position: relative;
+    left: 124px;
+    bottom: 22px;
+}
+.k{
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    color: rgb(1, 112, 70); 
+    position: relative;
+    right: 339px;
+}
+.l{
+    position: relative;
+    right: 264px;
+}
+.m{
+     position: relative;
+    right: 260px;
+}
+.n{
+     position: relative;
+    right: 255px;
+}
+.o{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+   position: relative;
+   right: 310px;
+}
+.p{
+    padding-left: 400px;
+    position: relative;
+    right:80px;
+}
+.q{
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+   position: relative;
+   right: 329px;
+}
+.r{
+    position: relative;
+    right: 95px;
+}
+.s{
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+   position: relative;
+   right: 317px;
+}
+.t{
+position: relative;
+   right: 249px;
+}
+.u{
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+   position: relative;
+   right: 70px;
+   bottom: 18px;
+}
+.v{
+   position: relative;
+   right: 32px; 
+   bottom: 18px;
+}
+.w{
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+   position: relative;
+   right: 150px;
+}
+.x{
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+   position: relative;
+   right: 110px;
+}
+.y{
+    position: relative;
+    top: 7px;
+}
+
+
+
+

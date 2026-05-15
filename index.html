@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Registration Form</title>
+</head>
+<body>
+    <center>
+        <div id="main">
+    <div id="box">
+        <span> <span id="sign">Sing Up</span> Create your account — quick & simple</span>
+    </div>
+    <br>
+    <div class="div">
+        <br>
+        <label for="name" class="a">First Name:</label><br>
+<input type="text" placeholder="e.g. Noor" class="b" required>
+ 
+<label for="name" class="c">Last Name:</label><br>
+<input type="text" placeholder="e.g. Fatima" class="d" required>
+<br>
+<label for="email adress" class="e">Email Adress:</label><br>
+<input type="email" placeholder="you@example.com" class="f" required>
+<br><br>
+<label for="phone num" class="g">Phone:</label><br>
+<input type="number" placeholder="0312-1234567" class="h" required>
+
+<label for="date of birth" class="i"> Date Of Bith</label><br>
+<input type="date" class="j" required>
+<br>
+<label for="Gender" class="k">Gender</label><br>
+<input type="radio" name="gender" class="l" required><label for="male" class="l">Male</label>&nbsp;&nbsp;
+<input type="radio" name="gender" class="m" required><label for="female" class="m">Female</label>&nbsp;&nbsp;
+<input type="radio" name="gender" class="n" required><label for="other" class="n">Other</label>&nbsp;&nbsp;
+<br><br>
+<label for="creat password" class="o">Creat Password</label><br>
+<input type="password" placeholder="At least 8 characters" class="p" required>
+<br><br>
+<label for="bio" class="q">Short Bio:</label><br>
+<textarea name="bio" cols="70" rows="4" maxlength="300" placeholder=" Tell us a little about yourself" class="r" required></textarea>
+<br>
+<label for="department" class="s">Department</label> <br>
+ <select name="department"class="t" required >
+    <option value="Development">Development</option>
+    <option value="Design">Design</option>
+    <option value="QA">QA</option>
+    <option value="Other">Other</option>
+ </select>
+ 
+ <label for="experience level" class="u">Experience level</label> <br>
+ <select name="experience level"class="v" required>
+    <option value="Intermadiate">Intermadiate</option>
+    <option value="Beginner">Beginner</option>
+    <option value="Expert">Expert</option>
+ </select>
+ <br>
+ <input type="checkbox" name="subscribe to newsletter" class="w" required> <label for="subscribe to newsletter" class="w">Subscribe To Newsletter</label>
+ <input type="checkbox" name="I accept the Term & Conditions" class="x" required><label for="I accept the Term & Conditions" class="x">I accept the <a href="#">Term & Conditions</a></label>
+<br>
+<input type="submit" value="Creat Account" title="Creat Your Account" class="y" >
+<input type="reset" value="Reset" class="y">
+<input type="button" value="Help"  onclick="alert('Need Help? Contact Support@example.com')" class="y">
+    </div>
+    <p>Already have an account?<a href="#">Sign-In</a> </p>
+    </div>
+    </center>
+</body>
+</html>
